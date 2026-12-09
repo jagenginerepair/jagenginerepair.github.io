@@ -1,1 +1,558 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jaguar XE Engine Repair Guide: Faults, Signs &amp; Fixes</title>
+  <meta name="description" content="Jaguar XE engine repair explained: Ingenium timing chain stretch, oil dilution, turbo faults, warning signs, repair vs replace, and how to choose a specialist.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <meta name="theme-color" content="#0c1411">
+  <link rel="canonical" href="https://jagenginerepair.github.io/">
 
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Jaguar XE Engine Repair Guide: Faults, Signs &amp; Fixes">
+  <meta property="og:description" content="The common Jaguar XE engine faults, the warning signs to catch early, and how to decide between repair and replacement.">
+  <meta property="og:url" content="https://jagenginerepair.github.io/">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Jaguar XE Engine Repair: A Straight-Talking Guide for Owners",
+        "description": "Common Jaguar XE engine faults, warning signs, repair vs replacement, and how to choose a specialist.",
+        "inLanguage": "en-GB",
+        "datePublished": "2026-12-10",
+        "dateModified": "2026-12-10",
+        "mainEntityOfPage": "https://jagenginerepair.github.io/",
+        "author": { "@type": "Organization", "name": "Jag Engine Repair", "url": "https://jagenginerepair.github.io/" },
+        "publisher": { "@type": "Organization", "name": "Jag Engine Repair", "url": "https://jagenginerepair.github.io/" },
+        "about": { "@type": "Car", "name": "Jaguar XE", "manufacturer": { "@type": "Organization", "name": "Jaguar" } }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is it worth repairing a Jaguar XE engine?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Usually, yes. The XE is a well-built aluminium saloon, and a repaired or reconditioned engine often costs far less than replacing the car. It makes most sense when the body, gearbox and electrics are in good health." }
+          },
+          {
+            "@type": "Question",
+            "name": "Which Jaguar XE engines have timing chain problems?",
+            "acceptedAnswer": { "@type": "Answer", "text": "The 2.0-litre Ingenium four-cylinder engines, especially the diesels built before the late-2019 upgrade, are the ones most associated with timing chain stretch. Poor servicing and the wrong oil make the problem far more likely." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I keep driving a Jaguar XE with a rattling engine?",
+            "acceptedAnswer": { "@type": "Answer", "text": "It is not a good idea. A rattle at start-up can point to a stretched timing chain, and if the chain jumps or snaps the pistons can hit the valves, turning a chain replacement into a full engine rebuild." }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does Jaguar XE engine repair take?",
+            "acceptedAnswer": { "@type": "Answer", "text": "A timing chain job or turbo replacement can often be done in a few days. A full rebuild or replacement engine takes longer, depending on parts availability and how much damage the inspection uncovers." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --night: #0c1411;
+      --night-2: #13201b;
+      --green: #1f4d3a;
+      --green-2: #2e6b52;
+      --gold: #c9a35b;
+      --gold-soft: #f6efe1;
+      --ink: #1a1d21;
+      --muted: #5f6872;
+      --line: #e6e2d9;
+      --paper: #fbfaf7;
+      --white: #ffffff;
+      --radius: 14px;
+      --shadow: 0 10px 30px rgba(12, 20, 17, .08);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+    body {
+      margin: 0;
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      font-size: 17.5px;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--green-2); text-underline-offset: 3px; }
+    a:hover { color: var(--green); }
+    img, svg { display: block; }
+    .container { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+
+    /* ---------- Top bar ---------- */
+    .topbar {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(12, 20, 17, .92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(201, 163, 91, .18);
+    }
+    .topbar .container { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+    .brand { display: flex; align-items: center; gap: 10px; color: var(--white); text-decoration: none; font-weight: 700; letter-spacing: .04em; }
+    .brand-mark {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--gold), #9c7a3c);
+      display: grid; place-items: center; color: var(--night); font-family: "Playfair Display", serif; font-size: 1.1rem;
+    }
+    .brand small { display: block; font-weight: 500; font-size: .68rem; letter-spacing: .18em; color: var(--gold); text-transform: uppercase; line-height: 1; margin-top: 3px; }
+    .nav { display: flex; gap: 26px; }
+    .nav a { color: #d7ddd9; text-decoration: none; font-size: .92rem; font-weight: 500; }
+    .nav a:hover { color: var(--gold); }
+    .nav-cta {
+      background: var(--gold); color: var(--night) !important; padding: 9px 16px; border-radius: 999px; font-weight: 600;
+    }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      position: relative; overflow: hidden; color: var(--white);
+      background:
+        radial-gradient(1000px 500px at 85% -10%, rgba(201, 163, 91, .22), transparent 60%),
+        radial-gradient(800px 500px at -10% 110%, rgba(46, 107, 82, .55), transparent 60%),
+        linear-gradient(160deg, var(--night) 0%, var(--night-2) 60%, #0f1915 100%);
+      padding: 88px 0 110px;
+    }
+    .hero::after {
+      content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .07;
+      background-image: repeating-linear-gradient(115deg, #fff 0 1px, transparent 1px 22px);
+    }
+    .hero .container { position: relative; z-index: 1; display: grid; grid-template-columns: 1.25fr .75fr; gap: 56px; align-items: center; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: .78rem; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); font-weight: 600;
+      border: 1px solid rgba(201, 163, 91, .4); padding: 6px 12px; border-radius: 999px;
+    }
+    .hero h1 {
+      font-family: "Playfair Display", Georgia, serif; font-weight: 700;
+      font-size: clamp(2.2rem, 4.6vw, 3.6rem); line-height: 1.1; margin: 22px 0 18px;
+    }
+    .hero h1 span { color: var(--gold); }
+    .hero .lead { color: #c9d2cd; font-size: 1.1rem; max-width: 620px; margin: 0 0 30px; }
+    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px; padding: 14px 24px; border-radius: 999px;
+      font-weight: 600; font-size: .98rem; text-decoration: none; transition: transform .15s ease, background .15s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-gold { background: var(--gold); color: var(--night); }
+    .btn-gold:hover { background: #d8b46d; color: var(--night); }
+    .btn-ghost { border: 1px solid rgba(255, 255, 255, .3); color: var(--white); }
+    .btn-ghost:hover { background: rgba(255, 255, 255, .08); color: var(--white); }
+
+    .hero-card {
+      background: rgba(255, 255, 255, .05); border: 1px solid rgba(255, 255, 255, .12);
+      border-radius: 20px; padding: 26px; backdrop-filter: blur(6px);
+    }
+    .hero-card h2 { font-size: .8rem; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); margin: 0 0 14px; font-weight: 600; }
+    .stat { display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-top: 1px solid rgba(255, 255, 255, .1); }
+    .stat:first-of-type { border-top: 0; padding-top: 0; }
+    .stat strong { font-family: "Playfair Display", serif; font-size: 2rem; color: var(--white); min-width: 56px; }
+    .stat span { color: #c9d2cd; font-size: .95rem; line-height: 1.4; }
+
+
+    /* ---------- Layout ---------- */
+    .layout { display: grid; grid-template-columns: 260px 1fr; gap: 56px; margin-top: -48px; position: relative; z-index: 2; }
+    .toc {
+      position: sticky; top: 92px; align-self: start;
+      background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow);
+      padding: 22px 20px; font-size: .9rem;
+    }
+    .toc strong { display: block; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }
+    .toc ol { list-style: none; margin: 0; padding: 0; counter-reset: toc; }
+    .toc li { counter-increment: toc; margin: 0; }
+    .toc a {
+      display: flex; gap: 10px; padding: 8px 6px; border-radius: 8px; color: var(--ink); text-decoration: none; line-height: 1.35;
+    }
+    .toc a::before { content: counter(toc, decimal-leading-zero); color: var(--gold); font-weight: 700; font-size: .78rem; padding-top: 2px; }
+    .toc a:hover { background: var(--gold-soft); }
+
+    article {
+      background: var(--white); border: 1px solid var(--line); border-radius: 20px; box-shadow: var(--shadow);
+      padding: 52px 56px; min-width: 0;
+    }
+    article > p:first-of-type::first-letter {
+      font-family: "Playfair Display", serif; float: left; font-size: 3.6rem; line-height: .9; padding: 6px 10px 0 0; color: var(--green);
+    }
+    h2, h3 { line-height: 1.25; color: var(--ink); }
+    article h2 {
+      font-family: "Playfair Display", Georgia, serif; font-size: 1.9rem; margin: 64px 0 14px;
+      display: flex; align-items: flex-start; gap: 14px;
+    }
+    article h2 .num {
+      flex: none; font-family: "Inter", sans-serif; font-size: .78rem; font-weight: 700; color: var(--gold);
+      border: 1px solid var(--gold); border-radius: 999px; padding: 4px 10px; margin-top: 8px; letter-spacing: .06em;
+    }
+    article h3 { font-size: 1.15rem; margin: 0 0 8px; }
+
+    .answer {
+      position: relative; background: linear-gradient(135deg, #f1f7f3, #f8f5ec);
+      border: 1px solid #d9e7de; border-left: 4px solid var(--green);
+      padding: 18px 22px 18px 22px; border-radius: 12px; margin: 14px 0 22px; font-weight: 500;
+    }
+    .answer::before {
+      content: "Quick answer"; display: block; font-size: .7rem; letter-spacing: .16em; text-transform: uppercase;
+      color: var(--green-2); font-weight: 700; margin-bottom: 4px;
+    }
+
+    /* Table */
+    .table-wrap { overflow-x: auto; margin: 26px 0; border: 1px solid var(--line); border-radius: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: .93rem; min-width: 560px; }
+    th { background: var(--night); color: var(--white); text-align: left; padding: 14px 16px; font-weight: 600; font-size: .85rem; letter-spacing: .02em; }
+    td { padding: 14px 16px; border-top: 1px solid var(--line); vertical-align: top; line-height: 1.55; }
+    tbody tr:nth-child(even) td { background: #faf8f3; }
+    td:first-child { font-weight: 600; }
+
+    /* Problem cards */
+    .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin: 24px 0; }
+    .card {
+      border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; background: var(--white);
+      transition: box-shadow .2s ease, transform .2s ease;
+    }
+    .card:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
+    .card .icon {
+      width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; margin-bottom: 14px;
+      background: var(--gold-soft); color: #8a6a2e;
+    }
+    .card p { margin: 8px 0 0; font-size: .97rem; line-height: 1.7; }
+    .card.wide { grid-column: 1 / -1; }
+    .tag { display: inline-block; font-size: .7rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: 3px 9px; border-radius: 999px; margin-left: 6px; vertical-align: middle; }
+    .tag-high { background: #fbe7e4; color: #a3342a; }
+    .tag-med { background: #fdf1dc; color: #8a5a12; }
+
+    /* Warning signs */
+    .signs { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; list-style: none; padding: 0; margin: 22px 0; }
+    .signs li {
+      display: flex; gap: 14px; align-items: flex-start; background: var(--paper); border: 1px solid var(--line);
+      border-radius: 12px; padding: 16px 18px; margin: 0; line-height: 1.55; font-size: .96rem;
+    }
+    .signs li svg { flex: none; color: #c0392b; margin-top: 3px; }
+    .signs strong { display: block; margin-bottom: 2px; }
+
+    .callout {
+      display: flex; gap: 16px; background: var(--night); color: #dfe6e2; border-radius: var(--radius); padding: 22px 24px; margin: 26px 0;
+    }
+    .callout svg { flex: none; color: var(--gold); margin-top: 2px; }
+    .callout p { margin: 0; }
+
+    /* Steps */
+    .steps { list-style: none; padding: 0; margin: 24px 0; counter-reset: step; }
+    .steps li {
+      counter-increment: step; position: relative; padding: 0 0 22px 62px; margin: 0;
+    }
+    .steps li::before {
+      content: counter(step); position: absolute; left: 0; top: 0; width: 40px; height: 40px; border-radius: 50%;
+      background: var(--green); color: var(--white); display: grid; place-items: center; font-weight: 700;
+    }
+    .steps li::after {
+      content: ""; position: absolute; left: 19px; top: 44px; bottom: 4px; width: 2px; background: var(--line);
+    }
+    .steps li:last-child::after { display: none; }
+    .steps strong { display: block; }
+
+    /* Specialist panel */
+    .specialist {
+      background:
+        radial-gradient(500px 220px at 100% 0%, rgba(201, 163, 91, .25), transparent 70%),
+        linear-gradient(140deg, var(--green), #173a2c);
+      color: #e7eee9; border-radius: 18px; padding: 34px 36px; margin: 26px 0;
+    }
+    .specialist h3 { color: var(--white); font-size: 1.2rem; margin-bottom: 12px; }
+    .specialist ul { margin: 0 0 18px; padding: 0; list-style: none; }
+    .specialist li { padding-left: 28px; position: relative; margin: 10px 0; }
+    .specialist li::before { content: "?"; position: absolute; left: 0; top: 1px; width: 20px; height: 20px; border-radius: 50%; background: var(--gold); color: var(--night); font-size: .75rem; font-weight: 700; display: grid; place-items: center; }
+    .specialist p { margin: 0; }
+    .specialist a { color: var(--gold); font-weight: 700; }
+    .specialist a:hover { color: #e6c27e; }
+
+    /* Checklist */
+    .checklist { list-style: none; padding: 0; margin: 22px 0; }
+    .checklist li {
+      display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px dashed var(--line); margin: 0;
+    }
+    .checklist li:last-child { border-bottom: 0; }
+    .checklist svg { flex: none; color: var(--green-2); margin-top: 4px; }
+
+    /* FAQ */
+    .faq details {
+      border: 1px solid var(--line); border-radius: 12px; margin: 12px 0; background: var(--white); overflow: hidden;
+    }
+    .faq summary {
+      cursor: pointer; list-style: none; padding: 18px 22px; font-weight: 600; display: flex; justify-content: space-between; gap: 16px; align-items: center;
+    }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: "+"; font-size: 1.4rem; color: var(--gold); font-weight: 400; transition: transform .2s ease; }
+    .faq details[open] summary::after { transform: rotate(45deg); }
+    .faq details[open] summary { border-bottom: 1px solid var(--line); }
+    .faq details p { margin: 0; padding: 16px 22px 20px; color: #3a4148; }
+    .faq h3 { display: inline; font-size: 1.02rem; margin: 0; }
+
+    .bottom-line {
+      margin-top: 56px; border-top: 3px solid var(--gold); padding-top: 8px;
+    }
+
+    /* CTA band */
+    .cta-band {
+      margin: 72px 0 0; background: var(--night); color: var(--white); padding: 64px 0; text-align: center;
+      background-image: radial-gradient(600px 260px at 50% 0%, rgba(201, 163, 91, .2), transparent 70%);
+    }
+    .cta-band h2 { font-family: "Playfair Display", serif; font-size: clamp(1.6rem, 3vw, 2.3rem); margin: 0 0 12px; color: var(--white); }
+    .cta-band p { color: #c9d2cd; max-width: 620px; margin: 0 auto 26px; }
+
+    footer { background: #080d0b; color: #8c9a93; font-size: .86rem; padding: 28px 0; }
+    footer .container { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    footer a { color: #b9c4be; }
+
+    /* ---------- Responsive ---------- */
+    @media (max-width: 980px) {
+      .hero .container { grid-template-columns: 1fr; }
+      .layout { grid-template-columns: 1fr; margin-top: -40px; }
+      .toc { position: static; }
+      .nav a:not(.nav-cta) { display: none; }
+    }
+    @media (max-width: 680px) {
+      body { font-size: 16.5px; }
+      .hero { padding: 64px 0 90px; }
+      article { padding: 30px 22px; border-radius: 16px; }
+      article h2 { font-size: 1.5rem; flex-direction: column; gap: 6px; }
+      article h2 .num { margin-top: 0; }
+      .cards, .signs { grid-template-columns: 1fr; }
+      .specialist { padding: 26px 22px; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container">
+    <a class="brand" href="https://jagenginerepair.github.io/">
+      <span class="brand-mark">J</span>
+      <span>JAG ENGINE REPAIR<small>Owner guides</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#problems">Common faults</a>
+      <a href="#signs">Warning signs</a>
+      <a href="#faq">FAQs</a>
+      <a class="nav-cta" href="#specialist">Find a specialist</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div>
+      <span class="eyebrow">Jaguar XE · Owner's Guide</span>
+      <h1>Jaguar XE Engine Repair: <span>A Straight-Talking Guide</span> for Owners</h1>
+      <p class="lead">The engines, the known weak spots, the warning signs, and how to choose between repair and replacement, explained in plain English.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#engines">Read the guide
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="#signs">Check the warning signs</a>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="At a glance">
+      <h2>At a glance</h2>
+      <div class="stat"><strong>4</strong><span>engine families fitted to the XE since 2015</span></div>
+      <div class="stat"><strong>#1</strong><span>known fault: timing chain stretch on 2.0 Ingenium engines</span></div>
+      <div class="stat"><strong>7</strong><span>warning signs every XE owner should know</span></div>
+    </aside>
+  </div>
+</section>
+
+<div class="container layout">
+  <nav class="toc" aria-label="Contents">
+    <strong>In this guide</strong>
+    <ol>
+      <li><a href="#engines">Which engines does the XE use?</a></li>
+      <li><a href="#problems">Most common engine problems</a></li>
+      <li><a href="#signs">Warning signs to act on</a></li>
+      <li><a href="#repair-or-replace">Repair or replace?</a></li>
+      <li><a href="#specialist">Choosing a specialist</a></li>
+      <li><a href="#prevention">Stopping it coming back</a></li>
+      <li><a href="#faq">FAQs</a></li>
+    </ol>
+  </nav>
+
+  <article>
+    <p>Jaguar XE engine repair is one of those subjects owners would rather not think about until a warning light comes on. The XE is a lovely saloon to drive: light, sharp and comfortable on a long run. Like most modern turbocharged cars, though, its engines have a few known weak spots, and catching them early is the difference between a manageable bill and a ruined engine.</p>
+
+    <p>This guide covers the engines fitted to the XE, the faults that come up most often, the symptoms to watch for, and how to decide between repairing and replacing. It's written for owners who want straight answers, without the jargon.</p>
+
+    <!-- ADD YOUR OWN EXPERIENCE HERE: a real repair you've done on an XE, a fault you see often, or a figure you've measured. First-hand detail helps this page rank and get cited by AI search. -->
+
+    <!-- ===== Engines ===== -->
+    <h2 id="engines"><span class="num">01</span>Which engines does the Jaguar XE use?</h2>
+    <p class="answer">Most Jaguar XEs run a 2.0-litre four-cylinder Ingenium engine, in either petrol or diesel form. The faster XE S used a 3.0-litre supercharged V6 until 2019, and very early petrol cars used a Ford-based 2.0-litre unit before Ingenium took over.</p>
+
+    <p>The XE arrived in 2015 on an aluminium-intensive platform and was the first car to use Jaguar Land Rover's in-house Ingenium engine family. At launch, <a href="https://media.jaguar.com/en-gb/news/2015/04/press-kit-new-jaguar-xe" rel="noopener" target="_blank">Jaguar's XE press kit</a> listed a 163PS Ingenium diesel alongside a 340PS supercharged V6 in the XE S. Later model years brought Ingenium petrols in 200PS, 250PS and 300PS forms. The V6 was raised to 380PS before it was dropped at the end of the 2019 model year.</p>
+
+    <p>Knowing which engine you have matters, because each one fails in its own way. Your V5C, the engine code on the block, or a quick VIN check will tell you.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Engine</th><th>Years (approx.)</th><th>Main things to watch</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>2.0 Ingenium diesel (20d, 163–180PS)</td><td>2015–2024</td><td>Timing chain stretch (especially pre-late-2019), DPF clogging, oil dilution, turbo wear</td></tr>
+          <tr><td>2.0 Ingenium petrol (200–300PS)</td><td>2017–2024</td><td>Timing chain wear, oil leaks, turbo and boost-related faults</td></tr>
+          <tr><td>2.0 Ford-based petrol (early 20t/25t)</td><td>2015–2017</td><td>Age-related leaks, coil packs, turbo condition</td></tr>
+          <tr><td>3.0 supercharged V6 (XE S)</td><td>2015–2019</td><td>Coolant leaks, supercharger wear, general ageing</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- ===== Problems ===== -->
+    <h2 id="problems"><span class="num">02</span>What are the most common Jaguar XE engine problems?</h2>
+    <p class="answer">The big one is timing chain stretch on the 2.0-litre Ingenium engines, followed by oil dilution and DPF problems on the diesels. Turbocharger failures and oil leaks make up most of the rest.</p>
+
+    <div class="cards">
+      <div class="card wide">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div>
+        <h3>Timing chain stretch <span class="tag tag-high">High risk</span></h3>
+        <p>This is the fault XE owners hear about most, and for good reason. The chain keeps the crankshaft and camshafts in step. As it stretches, the timing drifts, and if it jumps a tooth or breaks, the pistons can hit the valves. That turns a chain replacement into a full rebuild.</p>
+        <p><a href="https://www.whatcar.com/jaguar/xe/saloon/used-review/n831/reliability" rel="noopener" target="_blank">What Car?'s used XE reliability review</a> links the problem to engines that haven't been properly maintained, with a rattle or knock at start-up as the classic symptom. The diesel suffers most. <a href="https://www.autocar.co.uk/car-review/jaguar/xf-2015-2024/reliability" rel="noopener" target="_blank">Autocar notes</a> that Jaguar fitted the 2.0 diesel with an upgraded chain from 2019, so earlier engines carry the higher risk.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg></div>
+        <h3>Oil dilution &amp; DPF trouble <span class="tag tag-med">Diesel</span></h3>
+        <p>Diesel XEs have a particulate filter (DPF) that burns off soot by injecting extra fuel. If you mostly do short trips, those regeneration cycles keep getting interrupted. Some of that unburnt fuel ends up in the sump, thinning the oil that protects the chain, turbo and bearings.</p>
+        <p>The good news is that the XE, with its engine mounted lengthways, tends to suffer less than JLR's transverse-engined models. It isn't immune, though. A rising oil level, frequent "DPF full" messages or an early oil-service warning all deserve attention.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9"/><path d="M12 12l6-6"/><circle cx="12" cy="12" r="1.5"/></svg></div>
+        <h3>Turbo failures &amp; oil leaks <span class="tag tag-med">Common</span></h3>
+        <p>Turbos depend completely on clean oil, so a diluted or overdue oil change shortens their life. Typical signs are a whistle or whine under boost, blue or grey smoke, and a sudden drop in power with the car going into limp mode.</p>
+        <p>Oil leaks from seals and covers are also common as the cars get older. They're usually cheap to fix if you catch them early, and they can cause a fire if you don't.</p>
+      </div>
+
+      <div class="card wide">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg></div>
+        <h3>The V6 and early petrol engines</h3>
+        <p>The supercharged V6 is generally the tougher unit, and it doesn't suffer from the Ingenium chain problems. Being older and more powerful, it mostly needs attention to cooling-system leaks and wear on the supercharger as the miles build up. The early Ford-based petrols are fairly simple, but at this age they need checking for leaks and ignition faults.</p>
+      </div>
+    </div>
+
+    <!-- ===== Signs ===== -->
+    <h2 id="signs"><span class="num">03</span>Which warning signs mean your XE engine needs attention?</h2>
+    <p class="answer">A rattle at cold start, an engine management light, loss of power or limp mode, and an oil level that rises or drops between services are the signs to act on straight away. The sooner a specialist sees the car, the more likely the fix is a repair rather than a whole new engine.</p>
+
+    <ul class="signs">
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4M12 17h.01"/></svg><span><strong>Rattle after starting</strong>A few seconds of rattle from cold is the classic early sign of timing chain stretch.</span></li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4M12 17h.01"/></svg><span><strong>Timing or camshaft fault codes</strong>Often the chain again, picked up before you can hear it.</span></li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4M12 17h.01"/></svg><span><strong>Repeated DPF warnings</strong>A sign that fuel may be building up in the oil.</span></li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4M12 17h.01"/></svg><span><strong>Oil level rising</strong>On a diesel, this almost always means fuel dilution.</span></li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4M12 17h.01"/></svg><span><strong>Oil level dropping</strong>Either a leak or the engine burning oil, possibly through the turbo.</span></li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4M12 17h.01"/></svg><span><strong>Smoke, whistling or limp mode</strong>Often turbo- or boost-related.</span></li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4M12 17h.01"/></svg><span><strong>Coolant loss or overheating</strong>Worth checking straight away, especially on the V6.</span></li>
+    </ul>
+
+    <div class="callout">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+      <p>If you notice any of these, don't keep driving and hope it goes away. A chain that's stretching today can break next month, and that's what turns a repair into a replacement engine.</p>
+    </div>
+
+    <!-- ===== Repair or replace ===== -->
+    <h2 id="repair-or-replace"><span class="num">04</span>Should you repair or replace a Jaguar XE engine?</h2>
+    <p class="answer">If the fault is caught early, such as a stretched chain, a failing turbo or a leak, repairing the engine is almost always the better value. If the chain has already broken or the bottom end is damaged, a reconditioned or replacement engine is usually the more sensible fix.</p>
+
+    <p>A good specialist will tell you which situation you're in before you spend any money. Expect them to:</p>
+    <ol class="steps">
+      <li><strong>Run proper diagnostics</strong>Read the camshaft and crankshaft correlation values, not just the fault codes.</li>
+      <li><strong>Inspect inside the engine</strong>Use a borescope where needed to check for valve or piston damage.</li>
+      <li><strong>Check the oil</strong>Look for fuel dilution, metal particles or coolant contamination.</li>
+      <li><strong>Give a written quote</strong>Price each option, so you can compare repair, rebuild and replacement fairly.</li>
+    </ol>
+
+    <p>Think about the car as a whole, too. If the body, gearbox and electrics are sound, putting money into the engine keeps a capable car on the road for years. It's also usually far cheaper than swapping it for something newer.</p>
+
+    <!-- ===== Specialist ===== -->
+    <h2 id="specialist"><span class="num">05</span>How do you choose a specialist for Jaguar XE engine repair?</h2>
+    <p class="answer">Choose a workshop that works on Jaguar Land Rover engines every day, has the proper diagnostic equipment, and gives a written warranty on its work. General garages can do servicing, but Ingenium timing and engine rebuilds are specialist work.</p>
+
+    <div class="specialist">
+      <h3>Questions to ask before you book</h3>
+      <ul>
+        <li>Do they have JLR-level diagnostic software?</li>
+        <li>Do they fit a complete chain kit with guides and tensioners, rather than just the chain?</li>
+        <li>What warranty comes with a rebuilt or replacement engine, and does it cover parts and labour?</li>
+      </ul>
+      <p>A confident specialist will answer all of these without hesitating. If you want a team that focuses on this exact model, a dedicated <a href="https://jaguarengines.uk/xe">Jaguar XE Engine Repair</a> service is a good place to start. You'll be dealing with people who see these engines every week, not once a year.</p>
+    </div>
+
+    <!-- ===== Prevention ===== -->
+    <h2 id="prevention"><span class="num">06</span>How can you stop the problem coming back?</h2>
+    <p class="answer">Change the oil more often than the maximum interval, using exactly the specification Jaguar lists for your engine, and give a diesel a proper motorway run regularly. Those two habits do more to protect an Ingenium engine than anything else.</p>
+
+    <ul class="checklist">
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Shorten your oil-change intervals.</strong> Long gaps between changes are hard on timing chains and turbos, particularly on diesels.</span></li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Use the correct oil specification.</strong> The Jaguar approval in your handbook matters more than the brand on the bottle.</span></li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Let the DPF finish its job.</strong> A 20–30 minute run at steady speed every week or two helps the filter regenerate fully.</span></li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Deal with warning lights quickly.</strong> A cheap sensor fault ignored for months can lead to expensive damage elsewhere.</span></li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Keep the paperwork.</strong> A full service history protects the car's value and helps with any warranty or goodwill claim.</span></li>
+    </ul>
+
+    <!-- ===== FAQ ===== -->
+    <section class="faq" id="faq">
+      <h2><span class="num">07</span>Jaguar XE engine repair: frequently asked questions</h2>
+
+      <details open>
+        <summary><h3>Is it worth repairing a Jaguar XE engine?</h3></summary>
+        <p>Usually, yes. The XE is a well-built aluminium saloon, and a repaired or reconditioned engine often costs far less than replacing the car. It makes most sense when the body, gearbox and electrics are in good health.</p>
+      </details>
+      <details>
+        <summary><h3>Which Jaguar XE engines have timing chain problems?</h3></summary>
+        <p>The 2.0-litre Ingenium four-cylinder engines, especially the diesels built before the late-2019 upgrade, are the ones most associated with chain stretch. Poor servicing and the wrong oil make it far more likely.</p>
+      </details>
+      <details>
+        <summary><h3>Can I keep driving a Jaguar XE with a rattling engine?</h3></summary>
+        <p>It's not a good idea. A rattle at start-up can mean a stretched chain, and if it jumps or snaps, the pistons can hit the valves. At that point you're looking at a full rebuild rather than a chain kit.</p>
+      </details>
+      <details>
+        <summary><h3>How long does Jaguar XE engine repair take?</h3></summary>
+        <p>A timing chain job or turbo replacement can often be done in a few days. A full rebuild or replacement engine takes longer, depending on parts availability and how much damage the inspection uncovers.</p>
+      </details>
+    </section>
+
+    <section class="bottom-line">
+      <h2>The bottom line</h2>
+      <p>The Jaguar XE is a great car with a few well-known engine weak spots, and nearly all of them are manageable if you catch them early. Listen for the start-up rattle, watch the oil level, keep up with servicing and give a diesel the runs it needs. If something doesn't sound or feel right, get it checked by someone who knows these engines before a small job turns into a big one.</p>
+    </section>
+  </article>
+</div>
+
+<section class="cta-band">
+  <div class="container">
+    <h2>Heard a rattle? Don't wait for it to get worse.</h2>
+    <p>Most Jaguar XE engine problems are far cheaper to fix early. Run through the warning signs, then get the car checked by a specialist.</p>
+    <a class="btn btn-gold" href="#specialist">How to choose a specialist</a>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <span>© 2026 Jag Engine Repair</span>
+    <span>General information for Jaguar XE owners. Always get your own car inspected by a qualified technician before deciding on repairs.</span>
+  </div>
+</footer>
+
+</body>
+</html>
